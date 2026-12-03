@@ -1,7 +1,9 @@
 # All-Project-Introduction-
 个人完整项目，既记录，也作为简绍
 
-2023.12-2024.1 基于Vue+SpringBoot的数据库管理系统 技术选型：前端Vue3+Element组件库，后端SpringBoot+MyBatis，MySQL关系型数据库，Redis缓存中间件，JWT接口鉴权。
+2023.12-2024.1 基于Vue+SpringBoot的数据库管理系统 
+
+技术选型：前端Vue3+Element组件库，后端SpringBoot+MyBatis，MySQL关系型数据库，Redis缓存中间件，JWT接口鉴权。
 
 核心问题与解决：针对多表关联查询性能瓶颈，通过建立联合索引+Redis缓存热点数据，将查询耗时降低60%；设计角色权限模型，实现细粒度接口与数据权限管控；封装统一请求与异常处理模块，提升前后端联调效率。
 
